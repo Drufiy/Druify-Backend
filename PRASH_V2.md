@@ -1,5 +1,10 @@
 # Prash v2 — The AI DevOps Agent
 
+> ⚠️ **SUPERSEDED 2026-08-09.** The canonical, actively-maintained version of this file now lives in
+> [`Drufiy/prash-v2-backend`](https://github.com/Drufiy/prash-v2-backend/blob/main/PRASH_V2.md) — the
+> new repo created for the v2 build. This copy is left here for history only; it will not be updated
+> further. Go to the other repo for the current work division, decision log, and bug/idea tracker.
+
 **Status:** Approved direction, in planning. Single source of truth for the pivot from "CI/CD fixer" to "AI DevOps agent."
 **Owners:** Aradhya Mishra (founder), Aryan (CTO)
 **Team on this build:** Aradhya + Aryan, 2 Claude Code accounts each (4 total)
