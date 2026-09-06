@@ -57,7 +57,7 @@ Configure the required GitHub, Supabase, authentication, and model-provider envi
 - [Complete product document](./PRODUCT.md)
 - [Architecture and implementation roadmap](./ROADMAP.md)
 - [Sprint plan](./SPRINT_PLAN.md)
-- [Public frontend](https://github.com/ManeeshAwasthi/Prash-frontend)
+- [Public frontend](https://github.com/Drufiy/Prash-frontend)
 
 ## Status
 
